@@ -1,6 +1,5 @@
 # PulsePlay - Checkpoint 3
 # Basic database operations
-# Author: Roma Alimchandani
 
 
 # Option 1: Search songs by BPM range
